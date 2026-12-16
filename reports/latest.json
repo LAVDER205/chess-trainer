@@ -1,0 +1,176 @@
+{
+  "analysis": [
+    {
+      "findings": {
+        "analyzed_at_utc": "2026-12-16T20:45:23.557872+00:00",
+        "biggest_errors": [
+          {
+            "best": "Nd6+",
+            "best_line": "16. Nd6+ Kd7 17. Bh2 f5 18. exf6 Bc7",
+            "classification": "blunder",
+            "cp_loss": 352,
+            "fen_after": "r2qk2r/1p3ppp/pb2p3/1Np1P2n/2NpQB2/P6P/1PP2PP1/R4RK1 b kq - 1 16",
+            "fen_before": "r2qk2r/1p3ppp/pb2p3/1Np1P2n/3pQB2/P6P/1PPN1PP1/R4RK1 w kq - 0 16",
+            "move_number": 16,
+            "played": "Nc4",
+            "played_line": "16. Nc4 axb5 17. Nd6+ Kf8 18. Bh2 g6",
+            "ply": 31,
+            "score_before_cp": 659,
+            "score_played_cp": 307,
+            "side": "white"
+          },
+          {
+            "best": "Bd2",
+            "best_line": "18. Bd2 g6",
+            "classification": "mistake",
+            "cp_loss": 221,
+            "fen_after": "3qk2r/1Q3ppp/rN2p3/1pp1P2n/3p1B2/P6P/1PP2PP1/R4RK1 b k - 0 18",
+            "fen_before": "3qk2r/1p3ppp/rN2p3/1pp1P2n/3pQB2/P6P/1PP2PP1/R4RK1 w k - 1 18",
+            "move_number": 18,
+            "played": "Qxb7",
+            "played_line": "18. Qxb7 Rxb6",
+            "ply": 35,
+            "score_before_cp": 204,
+            "score_played_cp": -17,
+            "side": "white"
+          },
+          {
+            "best": "Nd6+",
+            "best_line": "17. Nd6+ Kf8 18. Bh2 g6 19. Qxb7 Ra7",
+            "classification": "mistake",
+            "cp_loss": 192,
+            "fen_after": "r2qk2r/1p3ppp/1N2p3/1pp1P2n/3pQB2/P6P/1PP2PP1/R4RK1 b kq - 0 17",
+            "fen_before": "r2qk2r/1p3ppp/1b2p3/1pp1P2n/2NpQB2/P6P/1PP2PP1/R4RK1 w kq - 0 17",
+            "move_number": 17,
+            "played": "Nxb6",
+            "played_line": "17. Nxb6 Qxb6",
+            "ply": 33,
+            "score_before_cp": 288,
+            "score_played_cp": 96,
+            "side": "white"
+          }
+        ],
+        "candidate_good_moves": [
+          {
+            "capture": true,
+            "check": false,
+            "cp_loss": 0,
+            "fen_before": "8/4k1pp/4N3/3Rp3/5r2/P6P/5PP1/R5K1 w - - 3 34",
+            "line": "34. Nxf4 Kf6 35. Nh5+ Kf5 36. Ng3+ Kf6",
+            "move_number": 34,
+            "played": "Nxf4",
+            "score_before_cp": 861,
+            "score_played_cp": 861,
+            "side": "white"
+          },
+          {
+            "capture": true,
+            "check": false,
+            "cp_loss": 0,
+            "fen_before": "8/7p/3k2p1/7R/5p2/P6P/5PP1/R5K1 w - - 0 37",
+            "line": "37. Rxh7 Ke6 38. Re1+ Kf6 39. Kh2 f3",
+            "move_number": 37,
+            "played": "Rxh7",
+            "score_before_cp": 835,
+            "score_played_cp": 857,
+            "side": "white"
+          },
+          {
+            "capture": true,
+            "check": false,
+            "cp_loss": 0,
+            "fen_before": "8/8/8/6pR/3k1p2/P6P/5PP1/1R4K1 w - - 4 40",
+            "line": "40. Rxg5 Kd3 41. Rb4 Kc2 42. Rc5+ Kd3",
+            "move_number": 40,
+            "played": "Rxg5",
+            "score_before_cp": 1494,
+            "score_played_cp": 1494,
+            "side": "white"
+          }
+        ],
+        "classification_counts": {
+          "blunder": 1,
+          "inaccuracy": 5,
+          "mistake": 6,
+          "ok": 29
+        },
+        "engine": "Stockfish 17.1",
+        "engine_time_per_position_s": 0.06,
+        "evaluated_user_moves": 41,
+        "mate_score_mapping_cp": 1500,
+        "mean_centipawn_loss": 50.7,
+        "threat_indicators": {
+          "capture_decisions": 3,
+          "checks_that_lost_eval": 3
+        }
+      },
+      "url": "https://www.chess.com/game/live/189863318374"
+    }
+  ],
+  "analyzed_games_last_24h": 1,
+  "analyzed_in_run": 40,
+  "backlog": 36,
+  "completed_last_24h": {
+    "draws": 0,
+    "earliest": "2026-12-16T23:20:34+03:00",
+    "first_rating": 426,
+    "games": 1,
+    "last_rating": 426,
+    "latest": "2026-12-16T23:20:34+03:00",
+    "losses": 0,
+    "openings": [
+      {
+        "games": 1,
+        "name": "D02"
+      }
+    ],
+    "win_rate_pct": 100.0,
+    "wins": 1
+  },
+  "first_run": true,
+  "historical_games_processed_this_run": 39,
+  "last_24h_games": [
+    {
+      "color": "white",
+      "date_msk": "2026-12-16T23:20:34+03:00",
+      "eco": "D02",
+      "opponent": "aidancarruthers",
+      "rating": 426,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/189863318374"
+    }
+  ],
+  "new_games": [
+    {
+      "color": "white",
+      "date_msk": "2026-12-16T23:20:34+03:00",
+      "eco": "D02",
+      "opening": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation-3.Bf4-Nf6-4.e3",
+      "opponent": "aidancarruthers",
+      "rating": 426,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/189863318374"
+    }
+  ],
+  "new_since_previous_sync": {
+    "draws": 0,
+    "earliest": "2026-12-16T23:20:34+03:00",
+    "first_rating": 426,
+    "games": 1,
+    "last_rating": 426,
+    "latest": "2026-12-16T23:20:34+03:00",
+    "losses": 0,
+    "openings": [
+      {
+        "games": 1,
+        "name": "D02"
+      }
+    ],
+    "win_rate_pct": 100.0,
+    "wins": 1
+  },
+  "source": "Chess.com Published-Data API",
+  "timestamp_msk": "2026-12-16T23:47:26.598603+03:00",
+  "total_analyzed": 40,
+  "total_fetched": 76
+}

@@ -1,0 +1,178 @@
+{
+  "current_week": {
+    "draws": 0,
+    "earliest": "2026-12-15T22:58:33+03:00",
+    "first_rating": 418,
+    "games": 2,
+    "last_rating": 426,
+    "latest": "2026-12-16T23:20:34+03:00",
+    "losses": 0,
+    "openings": [
+      {
+        "games": 1,
+        "name": "B10"
+      },
+      {
+        "games": 1,
+        "name": "D02"
+      }
+    ],
+    "win_rate_pct": 100.0,
+    "wins": 2
+  },
+  "current_week_analyzed": 2,
+  "current_week_games": [
+    {
+      "color": "black",
+      "date_msk": "2026-12-15T22:58:33+03:00",
+      "eco": "B10",
+      "opponent": "KlausNr01",
+      "rating": 418,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/189757374554"
+    },
+    {
+      "color": "white",
+      "date_msk": "2026-12-16T23:20:34+03:00",
+      "eco": "D02",
+      "opponent": "aidancarruthers",
+      "rating": 426,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/189863318374"
+    }
+  ],
+  "current_week_key_errors": [
+    {
+      "best": "Qb1",
+      "best_line": "14...Qb1 15. Nf3 Bxd3+ 16. Ke3 Nd5+ 17. Qxd5",
+      "classification": "blunder",
+      "cp_loss": 2021,
+      "fen_after": "Qn5r/p3kppp/4pnb1/8/8/3P4/P2BKPPP/q4BNR w - - 2 15",
+      "fen_before": "Qn2k2r/p4ppp/4pnb1/8/8/3P4/P2BKPPP/q4BNR b k - 1 14",
+      "move_number": 14,
+      "played": "Ke7",
+      "played_line": "14...Ke7 15. Bb4+ Ke8 16. Qxb8+ Kd7 17. Qb7+",
+      "ply": 28,
+      "score_before_cp": 527,
+      "score_played_cp": -1494,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/189757374554"
+    },
+    {
+      "best": "Rd8",
+      "best_line": "26...Rd8 27. Ne1 Qc3+ 28. Ke2 Rd2+ 29. Kf1",
+      "classification": "blunder",
+      "cp_loss": 729,
+      "fen_after": "7r/p4kpp/4pp2/4n3/2q4B/4KN2/5PPP/7R w - - 2 27",
+      "fen_before": "7r/p4kpp/2n1pp2/8/2q4B/4KN2/5PPP/7R b - - 1 26",
+      "move_number": 26,
+      "played": "Ne5",
+      "played_line": "26...Ne5 27. Nxe5+ fxe5 28. Rd1 Qf4+ 29. Ke2",
+      "ply": 52,
+      "score_before_cp": 1486,
+      "score_played_cp": 757,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/189757374554"
+    },
+    {
+      "best": "Nd6+",
+      "best_line": "16. Nd6+ Kd7 17. Bh2 f5 18. exf6 Bc7",
+      "classification": "blunder",
+      "cp_loss": 352,
+      "fen_after": "r2qk2r/1p3ppp/pb2p3/1Np1P2n/2NpQB2/P6P/1PP2PP1/R4RK1 b kq - 1 16",
+      "fen_before": "r2qk2r/1p3ppp/pb2p3/1Np1P2n/3pQB2/P6P/1PPN1PP1/R4RK1 w kq - 0 16",
+      "move_number": 16,
+      "played": "Nc4",
+      "played_line": "16. Nc4 axb5 17. Nd6+ Kf8 18. Bh2 g6",
+      "ply": 31,
+      "score_before_cp": 659,
+      "score_played_cp": 307,
+      "side": "white",
+      "url": "https://www.chess.com/game/live/189863318374"
+    },
+    {
+      "best": "Bd2",
+      "best_line": "18. Bd2 g6",
+      "classification": "mistake",
+      "cp_loss": 221,
+      "fen_after": "3qk2r/1Q3ppp/rN2p3/1pp1P2n/3p1B2/P6P/1PP2PP1/R4RK1 b k - 0 18",
+      "fen_before": "3qk2r/1p3ppp/rN2p3/1pp1P2n/3pQB2/P6P/1PP2PP1/R4RK1 w k - 1 18",
+      "move_number": 18,
+      "played": "Qxb7",
+      "played_line": "18. Qxb7 Rxb6",
+      "ply": 35,
+      "score_before_cp": 204,
+      "score_played_cp": -17,
+      "side": "white",
+      "url": "https://www.chess.com/game/live/189863318374"
+    }
+  ],
+  "current_week_move_counts": {
+    "blunder": 8,
+    "inaccuracy": 6,
+    "mistake": 9,
+    "ok": 47
+  },
+  "previous_week": {
+    "draws": 3,
+    "earliest": "2026-12-08T08:40:16+03:00",
+    "first_rating": 395,
+    "games": 23,
+    "last_rating": 410,
+    "latest": "2026-12-13T23:22:47+03:00",
+    "losses": 10,
+    "openings": [
+      {
+        "games": 5,
+        "name": "D02"
+      },
+      {
+        "games": 4,
+        "name": "B10"
+      },
+      {
+        "games": 4,
+        "name": "A40"
+      },
+      {
+        "games": 2,
+        "name": "D00"
+      },
+      {
+        "games": 1,
+        "name": "C00"
+      },
+      {
+        "games": 1,
+        "name": "B01"
+      },
+      {
+        "games": 1,
+        "name": "B18"
+      },
+      {
+        "games": 1,
+        "name": "B12"
+      },
+      {
+        "games": 1,
+        "name": "B13"
+      },
+      {
+        "games": 1,
+        "name": "A41"
+      }
+    ],
+    "win_rate_pct": 43.5,
+    "wins": 10
+  },
+  "previous_week_analyzed": 23,
+  "previous_week_move_counts": {
+    "blunder": 109,
+    "inaccuracy": 88,
+    "mistake": 112,
+    "ok": 530
+  },
+  "timestamp_msk": "2026-12-16T23:47:26.598603+03:00",
+  "week_start_msk": "2026-12-14"
+}
