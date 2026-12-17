@@ -1062,5 +1062,19 @@
     "rating": 426,
     "result": "win",
     "url": "https://www.chess.com/game/live/189863318374"
+  },
+  "189960691110": {
+    "color": "black",
+    "date_msk": "2026-12-17T21:51:45+03:00",
+    "eco": "B10",
+    "end_time": 1797533505,
+    "id": "189960691110",
+    "opening": "https://www.chess.com/openings/Caro-Kann-Defense-Two-Knights-Attack-3...dxe4-4.Nxe4-Bf5",
+    "opponent": "postik1818",
+    "opponent_rating": 411,
+    "plies": 74,
+    "rating": 434,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/189960691110"
   }
 }
