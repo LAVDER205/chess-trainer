@@ -1076,5 +1076,19 @@
     "rating": 434,
     "result": "win",
     "url": "https://www.chess.com/game/live/189960691110"
+  },
+  "190067942706": {
+    "color": "black",
+    "date_msk": "2026-12-18T22:40:47+03:00",
+    "eco": "D00",
+    "end_time": 1797622847,
+    "id": "190067942706",
+    "opening": "https://www.chess.com/openings/Queens-Pawn-Opening-Accelerated-London-System-2...c6-3.e3-Bf5",
+    "opponent": "mciah-is-gay",
+    "opponent_rating": 411,
+    "plies": 68,
+    "rating": 442,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190067942706"
   }
 }

@@ -3,9 +3,9 @@
     "draws": 0,
     "earliest": "2026-12-15T22:58:33+03:00",
     "first_rating": 418,
-    "games": 3,
-    "last_rating": 434,
-    "latest": "2026-12-17T21:51:45+03:00",
+    "games": 4,
+    "last_rating": 442,
+    "latest": "2026-12-18T22:40:47+03:00",
     "losses": 0,
     "openings": [
       {
@@ -15,12 +15,16 @@
       {
         "games": 1,
         "name": "D02"
+      },
+      {
+        "games": 1,
+        "name": "D00"
       }
     ],
     "win_rate_pct": 100.0,
-    "wins": 3
+    "wins": 4
   },
-  "current_week_analyzed": 3,
+  "current_week_analyzed": 4,
   "current_week_games": [
     {
       "color": "black",
@@ -48,6 +52,15 @@
       "rating": 434,
       "result": "win",
       "url": "https://www.chess.com/game/live/189960691110"
+    },
+    {
+      "color": "black",
+      "date_msk": "2026-12-18T22:40:47+03:00",
+      "eco": "D00",
+      "opponent": "mciah-is-gay",
+      "rating": 442,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/190067942706"
     }
   ],
   "current_week_key_errors": [
@@ -66,6 +79,38 @@
       "score_played_cp": -1494,
       "side": "black",
       "url": "https://www.chess.com/game/live/189757374554"
+    },
+    {
+      "best": "Kh8",
+      "best_line": "22...Kh8",
+      "classification": "blunder",
+      "cp_loss": 1473,
+      "fen_after": "1q2r1k1/3n1p1n/2pb3Q/pp1p4/P2P1P2/1PP2R2/3N3P/R5K1 w - - 3 23",
+      "fen_before": "1q3rk1/3n1p1n/2pb3Q/pp1p4/P2P1P2/1PP2R2/3N3P/R5K1 b - - 2 22",
+      "move_number": 22,
+      "played": "Re8",
+      "played_line": "22...Re8 23. Rg3+ Kh8 24. Qg7#",
+      "ply": 44,
+      "score_before_cp": -25,
+      "score_played_cp": -1498,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/190067942706"
+    },
+    {
+      "best": "Rxg8+",
+      "best_line": "27...Rxg8+ 28. Kh1 Bxd2 29. axb5 Rg3 30. Raf1",
+      "classification": "blunder",
+      "cp_loss": 1181,
+      "fen_after": "1q2r1Q1/3nkp2/2p5/pp1p4/P2P3P/1PP2R2/3b4/R5K1 w - - 0 28",
+      "fen_before": "1q2r1Q1/3nkp2/2p5/pp1p4/P2P1b1P/1PP2R2/3N4/R5K1 b - - 1 27",
+      "move_number": 27,
+      "played": "Bxd2",
+      "played_line": "27...Bxd2 28. Re1+ Bxe1 29. Re3+ Kd6 30. Rxe8",
+      "ply": 54,
+      "score_before_cp": 757,
+      "score_played_cp": -424,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/190067942706"
     },
     {
       "best": "Qxf3",
@@ -149,10 +194,10 @@
     }
   ],
   "current_week_move_counts": {
-    "blunder": 13,
-    "inaccuracy": 11,
-    "mistake": 13,
-    "ok": 70
+    "blunder": 20,
+    "inaccuracy": 12,
+    "mistake": 17,
+    "ok": 92
   },
   "previous_week": {
     "draws": 3,
@@ -214,6 +259,6 @@
     "mistake": 112,
     "ok": 530
   },
-  "timestamp_msk": "2026-12-18T01:04:32.029221+03:00",
+  "timestamp_msk": "2026-12-19T00:57:21.792196+03:00",
   "week_start_msk": "2026-12-14"
 }
