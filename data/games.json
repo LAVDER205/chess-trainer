@@ -1090,5 +1090,33 @@
     "rating": 442,
     "result": "win",
     "url": "https://www.chess.com/game/live/190067942706"
+  },
+  "190171295290": {
+    "color": "white",
+    "date_msk": "2026-12-19T23:10:05+03:00",
+    "eco": "A43",
+    "end_time": 1797711005,
+    "id": "190171295290",
+    "opening": "https://www.chess.com/openings/Old-Benoni-Defense",
+    "opponent": "Pifou15",
+    "opponent_rating": 444,
+    "plies": 128,
+    "rating": 442,
+    "result": "draw",
+    "url": "https://www.chess.com/game/live/190171295290"
+  },
+  "190172858774": {
+    "color": "white",
+    "date_msk": "2026-12-19T23:18:57+03:00",
+    "eco": "D02",
+    "end_time": 1797711537,
+    "id": "190172858774",
+    "opening": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation-3.Bf4",
+    "opponent": "LateMillion4",
+    "opponent_rating": 387,
+    "plies": 39,
+    "rating": 450,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190172858774"
   }
 }
