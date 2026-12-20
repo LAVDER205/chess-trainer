@@ -1118,5 +1118,47 @@
     "rating": 450,
     "result": "win",
     "url": "https://www.chess.com/game/live/190172858774"
+  },
+  "190267205762": {
+    "color": "black",
+    "date_msk": "2026-12-20T21:52:45+03:00",
+    "eco": "B10",
+    "end_time": 1797792765,
+    "id": "190267205762",
+    "opening": "https://www.chess.com/openings/Caro-Kann-Defense",
+    "opponent": "Shaks3025",
+    "opponent_rating": 466,
+    "plies": 59,
+    "rating": 442,
+    "result": "loss",
+    "url": "https://www.chess.com/game/live/190267205762"
+  },
+  "190267974364": {
+    "color": "white",
+    "date_msk": "2026-12-20T22:02:21+03:00",
+    "eco": "D02",
+    "end_time": 1797793341,
+    "id": "190267974364",
+    "opening": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation-3.Bf4-Nf6-4.e3",
+    "opponent": "Julo-ist-nicht-Tuff",
+    "opponent_rating": 465,
+    "plies": 50,
+    "rating": 434,
+    "result": "loss",
+    "url": "https://www.chess.com/game/live/190267974364"
+  },
+  "190268840960": {
+    "color": "black",
+    "date_msk": "2026-12-20T22:21:37+03:00",
+    "eco": "A00",
+    "end_time": 1797794497,
+    "id": "190268840960",
+    "opening": "https://www.chess.com/openings/Kings-Fianchetto-Opening",
+    "opponent": "cringetyper",
+    "opponent_rating": 391,
+    "plies": 128,
+    "rating": 442,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190268840960"
   }
 }
