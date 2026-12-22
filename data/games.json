@@ -1160,5 +1160,61 @@
     "rating": 442,
     "result": "win",
     "url": "https://www.chess.com/game/live/190268840960"
+  },
+  "190475495834": {
+    "color": "white",
+    "date_msk": "2026-12-22T21:49:08+03:00",
+    "eco": "A48",
+    "end_time": 1797965348,
+    "id": "190475495834",
+    "opening": "https://www.chess.com/openings/Indian-Game-East-Indian-London-System-3...d6-4.e3",
+    "opponent": "DDwins4",
+    "opponent_rating": 431,
+    "plies": 94,
+    "rating": 434,
+    "result": "loss",
+    "url": "https://www.chess.com/game/live/190475495834"
+  },
+  "190476636378": {
+    "color": "black",
+    "date_msk": "2026-12-22T22:00:57+03:00",
+    "eco": "D02",
+    "end_time": 1797966057,
+    "id": "190476636378",
+    "opening": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Variation-2...c6-3.g3-Bf5-4.Bg2",
+    "opponent": "Chibozwa",
+    "opponent_rating": 422,
+    "plies": 53,
+    "rating": 426,
+    "result": "loss",
+    "url": "https://www.chess.com/game/live/190476636378"
+  },
+  "190477759934": {
+    "color": "white",
+    "date_msk": "2026-12-22T22:01:26+03:00",
+    "eco": "D02",
+    "end_time": 1797966086,
+    "id": "190477759934",
+    "opening": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Variation",
+    "opponent": "RockHero67",
+    "opponent_rating": 424,
+    "plies": 3,
+    "rating": 434,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190477759934"
+  },
+  "190477804132": {
+    "color": "black",
+    "date_msk": "2026-12-22T22:05:10+03:00",
+    "eco": "B10",
+    "end_time": 1797966310,
+    "id": "190477804132",
+    "opening": "https://www.chess.com/openings/Caro-Kann-Defense-Two-Knights-Attack-3...dxe4-4.Nxe4-Bf5",
+    "opponent": "Batykja",
+    "opponent_rating": 436,
+    "plies": 40,
+    "rating": 442,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190477804132"
   }
 }
