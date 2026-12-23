@@ -1216,5 +1216,19 @@
     "rating": 442,
     "result": "win",
     "url": "https://www.chess.com/game/live/190477804132"
+  },
+  "190581213400": {
+    "color": "black",
+    "date_msk": "2026-12-23T21:50:36+03:00",
+    "eco": "B12",
+    "end_time": 1798051836,
+    "id": "190581213400",
+    "opening": "https://www.chess.com/openings/Caro-Kann-Defense-Advance-Variation-3...Bf5-4.c3-e6",
+    "opponent": "FaridBaygaliev",
+    "opponent_rating": 443,
+    "plies": 92,
+    "rating": 450,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190581213400"
   }
 }

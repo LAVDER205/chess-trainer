@@ -3,9 +3,9 @@
     "draws": 0,
     "earliest": "2026-12-22T21:49:08+03:00",
     "first_rating": 434,
-    "games": 4,
-    "last_rating": 442,
-    "latest": "2026-12-22T22:05:10+03:00",
+    "games": 5,
+    "last_rating": 450,
+    "latest": "2026-12-23T21:50:36+03:00",
     "losses": 2,
     "openings": [
       {
@@ -19,12 +19,16 @@
       {
         "games": 1,
         "name": "B10"
+      },
+      {
+        "games": 1,
+        "name": "B12"
       }
     ],
-    "win_rate_pct": 50.0,
-    "wins": 2
+    "win_rate_pct": 60.0,
+    "wins": 3
   },
-  "current_week_analyzed": 4,
+  "current_week_analyzed": 5,
   "current_week_games": [
     {
       "color": "white",
@@ -61,6 +65,15 @@
       "rating": 442,
       "result": "win",
       "url": "https://www.chess.com/game/live/190477804132"
+    },
+    {
+      "color": "black",
+      "date_msk": "2026-12-23T21:50:36+03:00",
+      "eco": "B12",
+      "opponent": "FaridBaygaliev",
+      "rating": 450,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/190581213400"
     }
   ],
   "current_week_key_errors": [
@@ -95,6 +108,38 @@
       "score_played_cp": -1499,
       "side": "black",
       "url": "https://www.chess.com/game/live/190476636378"
+    },
+    {
+      "best": "Qh3+",
+      "best_line": "25...Qh3+ 26. Kg5 f6+ 27. Qxf6 gxf6+ 28. Kf4",
+      "classification": "blunder",
+      "cp_loss": 715,
+      "fen_after": "5rk1/5ppp/p1p1p3/2Pp4/7K/4Bq2/5P1P/Q6b w - - 0 26",
+      "fen_before": "5rk1/5ppp/p1p1p3/2Pp4/7K/4Bq2/5PbP/Q6R b - - 2 25",
+      "move_number": 25,
+      "played": "Bxh1",
+      "played_line": "25...Bxh1 26. Qg1 Qe4+ 27. Kh3 f6 28. Bh6",
+      "ply": 50,
+      "score_before_cp": 1496,
+      "score_played_cp": 781,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/190581213400"
+    },
+    {
+      "best": "Bxc3+",
+      "best_line": "14...Bxc3+ 15. Bd2 Bxa1 16. Qxa1 Rb1+ 17. Qxb1",
+      "classification": "blunder",
+      "cp_loss": 709,
+      "fen_after": "3q1rk1/5ppp/p1p1pb2/PrPp1b2/8/2P5/5PPP/R1BQKBNR w KQ - 1 15",
+      "fen_before": "1r1q1rk1/5ppp/p1p1pb2/P1Pp1b2/8/2P5/5PPP/R1BQKBNR b KQ - 0 14",
+      "move_number": 14,
+      "played": "Rb5",
+      "played_line": "14...Rb5 15. Bxb5 Bxc3+ 16. Bd2 Bxa1 17. Bxa6",
+      "ply": 28,
+      "score_before_cp": 424,
+      "score_played_cp": -285,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/190581213400"
     },
     {
       "best": "Bxg7",
@@ -162,10 +207,10 @@
     }
   ],
   "current_week_move_counts": {
-    "blunder": 8,
-    "inaccuracy": 8,
-    "mistake": 7,
-    "ok": 72
+    "blunder": 16,
+    "inaccuracy": 11,
+    "mistake": 9,
+    "ok": 105
   },
   "previous_week": {
     "draws": 1,
@@ -207,6 +252,6 @@
     "mistake": 53,
     "ok": 211
   },
-  "timestamp_msk": "2026-12-23T02:04:18.678898+03:00",
+  "timestamp_msk": "2026-12-24T01:54:12.653884+03:00",
   "week_start_msk": "2026-12-21"
 }
