@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172720"><title>Chess Trainer · LAVDER205</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><div class="mark">♞</div><div>Chess Trainer<small>LAVDER205</small></div></div><nav><button id="nav-home" class="nav active">Тренировки</button><button id="nav-history" class="nav">Прогресс</button></nav></header>
+<main>
+<section id="loading" class="panel">Загружаем шахматные позиции…</section>
+<section id="home" hidden>
+  <div class="hero">
+    <div><p class="eyebrow">ПЕРСОНАЛЬНОЕ ЗАНЯТИЕ</p><h1>Тренировка дня</h1><p id="daily-desc"></p><div id="daily-topics" class="chips"></div><p id="data-date" class="muted small"></p>
+    <div class="duration"><span>Длительность</span><div id="duration" class="seg"></div></div>
+    <button id="start-daily" class="primary">Начать тренировку <span>→</span></button></div>
+    <div class="hero-art" aria-hidden="true"><div class="hero-board"><span>♚</span><span>♞</span><span>♙</span><span>♖</span></div></div>
+  </div>
+  <div class="section-title"><h2>Выбрать навык</h2><p>Занимайся в своём темпе. Не нужно играть на скорость.</p></div>
+  <div id="themes" class="theme-grid"></div>
+  <div class="footnote">Оригинальные учебные позиции проверены по правилам шахмат. Задания из партий используют сохранённые рекомендации Stockfish.</div>
+</section>
+<section id="session" hidden>
+  <div class="session-head"><button id="back" class="text-btn">← Тренировки</button><div class="session-status"><span id="counter"></span><span class="time" id="timer">15:00</span><button id="pause" class="text-btn">Пауза</button></div></div>
+  <div class="track"><div id="progress"></div></div>
+  <div class="session-grid">
+    <div class="board-wrap"><div id="turn" class="turn"></div><div id="board" class="board" role="group" aria-label="Шахматная доска"></div><p class="board-note">Нажми на фигуру, затем на поле назначения.</p></div>
+    <article class="panel task">
+      <div class="chips"><span id="topic" class="chip"></span><span id="difficulty" class="chip"></span></div>
+      <h2 id="prompt"></h2><p id="source"></p>
+      <div id="feedback" aria-live="polite" class="feedback">Выбери ход.</div>
+      <div id="hint-text" class="hint" hidden></div>
+      <div id="solution" class="solution" hidden></div>
+      <div class="actions"><button id="hint" class="secondary">Подсказка</button><button id="reveal" class="secondary">Показать решение</button><button id="next" class="primary" hidden>Следующая задача →</button></div>
+      <button id="finish" class="text-btn danger">Завершить занятие</button>
+    </article>
+  </div>
+</section>
+<section id="summary" class="panel summary" hidden><p class="eyebrow">ЗАНЯТИЕ ЗАВЕРШЕНО</p><h1>Хорошая работа!</h1><p id="summary-text"></p><div id="summary-metrics" class="stats"></div><div id="summary-skills"></div><button id="summary-home" class="primary">К тренировкам →</button></section>
+<section id="history" hidden><div class="section-title"><h1>Твой прогресс</h1><p>Сохраняется в этом браузере, без аккаунта и рейтинговой гонки.</p></div><div id="history-metrics" class="stats"></div><div class="panel"><h2>Навыки</h2><div id="skill-list"></div></div><div class="panel"><h2>Последние занятия</h2><div id="history-list"></div><div class="actions"><button id="export" class="secondary">Скачать статистику</button></div></div></section>
+</main>
+<footer>Chess Trainer · Учиться важнее, чем выигрывать каждую партию.</footer>
+<dialog id="promotion"><h2>В какую фигуру превратить пешку?</h2><div id="promo-options" class="actions"></div><button id="promo-cancel" class="secondary">Отмена</button></dialog>
+</body></html>
