@@ -5,91 +5,19 @@
   "backlog": 0,
   "completed_last_24h": {
     "draws": 0,
-    "earliest": "2026-12-24T22:32:01+03:00",
-    "first_rating": 443,
-    "games": 6,
-    "last_rating": 435,
-    "latest": "2026-12-24T23:22:15+03:00",
-    "losses": 4,
-    "openings": [
-      {
-        "games": 3,
-        "name": "A40"
-      },
-      {
-        "games": 1,
-        "name": "D00"
-      },
-      {
-        "games": 1,
-        "name": "B10"
-      },
-      {
-        "games": 1,
-        "name": "A41"
-      }
-    ],
-    "win_rate_pct": 33.3,
-    "wins": 2
+    "earliest": null,
+    "first_rating": null,
+    "games": 0,
+    "last_rating": null,
+    "latest": null,
+    "losses": 0,
+    "openings": [],
+    "win_rate_pct": null,
+    "wins": 0
   },
   "first_run": false,
   "historical_games_processed_this_run": 0,
-  "last_24h_games": [
-    {
-      "color": "white",
-      "date_msk": "2026-12-24T22:32:01+03:00",
-      "eco": "A40",
-      "opponent": "DrPanoramix",
-      "rating": 443,
-      "result": "loss",
-      "url": "https://www.chess.com/game/live/190691459636"
-    },
-    {
-      "color": "white",
-      "date_msk": "2026-12-24T22:35:55+03:00",
-      "eco": "A40",
-      "opponent": "Ucef-F",
-      "rating": 435,
-      "result": "loss",
-      "url": "https://www.chess.com/game/live/190692303258"
-    },
-    {
-      "color": "white",
-      "date_msk": "2026-12-24T22:47:59+03:00",
-      "eco": "A40",
-      "opponent": "MisSassy100",
-      "rating": 443,
-      "result": "win",
-      "url": "https://www.chess.com/game/live/190692643448"
-    },
-    {
-      "color": "black",
-      "date_msk": "2026-12-24T22:58:26+03:00",
-      "eco": "D00",
-      "opponent": "elismaaaaa",
-      "rating": 435,
-      "result": "loss",
-      "url": "https://www.chess.com/game/live/190693702560"
-    },
-    {
-      "color": "black",
-      "date_msk": "2026-12-24T23:04:00+03:00",
-      "eco": "B10",
-      "opponent": "Valentin02122005",
-      "rating": 427,
-      "result": "loss",
-      "url": "https://www.chess.com/game/live/190694636180"
-    },
-    {
-      "color": "white",
-      "date_msk": "2026-12-24T23:22:15+03:00",
-      "eco": "A41",
-      "opponent": "andry_e4",
-      "rating": 435,
-      "result": "win",
-      "url": "https://www.chess.com/game/live/190695085414"
-    }
-  ],
+  "last_24h_games": [],
   "new_games": [],
   "new_since_previous_sync": {
     "draws": 0,
@@ -104,7 +32,7 @@
     "wins": 0
   },
   "source": "Chess.com Published-Data API",
-  "timestamp_msk": "2026-12-25T15:37:03.395684+03:00",
+  "timestamp_msk": "2026-12-26T01:51:12.574428+03:00",
   "total_analyzed": 94,
   "total_fetched": 94
 }
