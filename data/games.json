@@ -1314,5 +1314,19 @@
     "rating": 435,
     "result": "win",
     "url": "https://www.chess.com/game/live/190695085414"
+  },
+  "190843217926": {
+    "color": "black",
+    "date_msk": "2026-12-26T12:04:10+03:00",
+    "eco": "B10",
+    "end_time": 1798275850,
+    "id": "190843217926",
+    "opening": "https://www.chess.com/openings/Caro-Kann-Defense",
+    "opponent": "MaxAaron24",
+    "opponent_rating": 440,
+    "plies": 106,
+    "rating": 443,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/190843217926"
   }
 }

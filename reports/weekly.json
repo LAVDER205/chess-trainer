@@ -3,11 +3,15 @@
     "draws": 0,
     "earliest": "2026-12-22T21:49:08+03:00",
     "first_rating": 434,
-    "games": 11,
-    "last_rating": 435,
-    "latest": "2026-12-24T23:22:15+03:00",
+    "games": 12,
+    "last_rating": 443,
+    "latest": "2026-12-26T12:04:10+03:00",
     "losses": 6,
     "openings": [
+      {
+        "games": 3,
+        "name": "B10"
+      },
       {
         "games": 3,
         "name": "A40"
@@ -15,10 +19,6 @@
       {
         "games": 2,
         "name": "D02"
-      },
-      {
-        "games": 2,
-        "name": "B10"
       },
       {
         "games": 1,
@@ -37,10 +37,10 @@
         "name": "A41"
       }
     ],
-    "win_rate_pct": 45.5,
-    "wins": 5
+    "win_rate_pct": 50.0,
+    "wins": 6
   },
-  "current_week_analyzed": 11,
+  "current_week_analyzed": 12,
   "current_week_games": [
     {
       "color": "white",
@@ -140,6 +140,15 @@
       "rating": 435,
       "result": "win",
       "url": "https://www.chess.com/game/live/190695085414"
+    },
+    {
+      "color": "black",
+      "date_msk": "2026-12-26T12:04:10+03:00",
+      "eco": "B10",
+      "opponent": "MaxAaron24",
+      "rating": 443,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/190843217926"
     }
   ],
   "current_week_key_errors": [
@@ -206,6 +215,22 @@
       "score_played_cp": -765,
       "side": "white",
       "url": "https://www.chess.com/game/live/190691459636"
+    },
+    {
+      "best": "Kh8",
+      "best_line": "16...Kh8 17. Nxc8 Rxc8 18. Bc5 Rxc5 19. dxc5",
+      "classification": "blunder",
+      "cp_loss": 906,
+      "fen_after": "r1r2k2/p3Nppp/1q1Bpn2/1p3b2/2BP4/8/PPP2NPP/R3R1K1 w - - 3 17",
+      "fen_before": "r1r3k1/p3Nppp/1q1Bpn2/1p3b2/2BP4/8/PPP2NPP/R3R1K1 b - - 2 16",
+      "move_number": 16,
+      "played": "Kf8",
+      "played_line": "16...Kf8 17. Nxc8+ Qxd6 18. Nxd6 bxc4 19. Nxc4",
+      "ply": 32,
+      "score_before_cp": 311,
+      "score_played_cp": -595,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/190843217926"
     },
     {
       "best": "Qe5+",
@@ -400,6 +425,22 @@
       "url": "https://www.chess.com/game/live/190476636378"
     },
     {
+      "best": "Ke5",
+      "best_line": "46...Ke5 47. Kh4 e2 48. Kg4 Ke4 49. Kg3",
+      "classification": "blunder",
+      "cp_loss": 488,
+      "fen_after": "8/5p2/8/3k2K1/8/8/4p2P/8 w - - 0 47",
+      "fen_before": "8/5p2/8/3k2K1/8/4p3/7P/8 b - - 0 46",
+      "move_number": 46,
+      "played": "e2",
+      "played_line": "46...e2 47. Kf6 e1=Q 48. Kxf7 Qe6+ 49. Kg7",
+      "ply": 92,
+      "score_before_cp": 1356,
+      "score_played_cp": 868,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/190843217926"
+    },
+    {
       "best": "Bg3",
       "best_line": "7. Bg3 Bg4 8. Nc3 O-O-O 9. h3 Bh5",
       "classification": "blunder",
@@ -430,45 +471,13 @@
       "score_played_cp": -699,
       "side": "white",
       "url": "https://www.chess.com/game/live/190692303258"
-    },
-    {
-      "best": "e4",
-      "best_line": "4. e4 Be7",
-      "classification": "mistake",
-      "cp_loss": 102,
-      "fen_after": "rnbqk1nr/pppp1ppp/3bp3/6B1/3P4/2P2N2/PP2PPPP/RN1QKB1R b KQkq - 2 4",
-      "fen_before": "rnbqk1nr/pppp1ppp/3bp3/8/3P4/2P2N2/PP2PPPP/RNBQKB1R w KQkq - 1 4",
-      "move_number": 4,
-      "played": "Bg5",
-      "played_line": "4. Bg5 Be7 5. Bf4 d5 6. Nbd2 Nf6",
-      "ply": 7,
-      "score_before_cp": 159,
-      "score_played_cp": 57,
-      "side": "white",
-      "url": "https://www.chess.com/game/live/190692643448"
-    },
-    {
-      "best": "Nbd2",
-      "best_line": "8. Nbd2 g4 9. Nxe5 Bxe5 10. Bxe5 Nf6",
-      "classification": "inaccuracy",
-      "cp_loss": 76,
-      "fen_after": "rnbqk1nr/pppp3p/3b4/4N1p1/8/2P3B1/PP2PPPP/RN1QKB1R b KQkq - 0 8",
-      "fen_before": "rnbqk1nr/pppp3p/3b4/4p1p1/8/2P2NB1/PP2PPPP/RN1QKB1R w KQkq - 0 8",
-      "move_number": 8,
-      "played": "Nxe5",
-      "played_line": "8. Nxe5 Nf6 9. Nf3 Bxg3 10. hxg3 g4",
-      "ply": 15,
-      "score_before_cp": 259,
-      "score_played_cp": 183,
-      "side": "white",
-      "url": "https://www.chess.com/game/live/190692643448"
     }
   ],
   "current_week_move_counts": {
-    "blunder": 35,
-    "inaccuracy": 32,
-    "mistake": 27,
-    "ok": 211
+    "blunder": 38,
+    "inaccuracy": 40,
+    "mistake": 31,
+    "ok": 249
   },
   "previous_week": {
     "draws": 1,
@@ -510,6 +519,6 @@
     "mistake": 53,
     "ok": 211
   },
-  "timestamp_msk": "2026-12-26T01:51:12.574428+03:00",
+  "timestamp_msk": "2026-12-27T00:47:22.158206+03:00",
   "week_start_msk": "2026-12-21"
 }
