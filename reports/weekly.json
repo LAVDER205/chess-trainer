@@ -1,20 +1,73 @@
 {
   "current_week": {
     "draws": 0,
-    "earliest": null,
-    "first_rating": null,
-    "games": 0,
-    "last_rating": null,
-    "latest": null,
+    "earliest": "2026-12-28T21:56:13+03:00",
+    "first_rating": 451,
+    "games": 1,
+    "last_rating": 451,
+    "latest": "2026-12-28T21:56:13+03:00",
     "losses": 0,
-    "openings": [],
-    "win_rate_pct": null,
-    "wins": 0
+    "openings": [
+      {
+        "games": 1,
+        "name": "D02"
+      }
+    ],
+    "win_rate_pct": 100.0,
+    "wins": 1
   },
-  "current_week_analyzed": 0,
-  "current_week_games": [],
-  "current_week_key_errors": [],
-  "current_week_move_counts": {},
+  "current_week_analyzed": 1,
+  "current_week_games": [
+    {
+      "color": "white",
+      "date_msk": "2026-12-28T21:56:13+03:00",
+      "eco": "D02",
+      "opponent": "PerseveringMerit",
+      "rating": 451,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/191106579864"
+    }
+  ],
+  "current_week_key_errors": [
+    {
+      "best": "Qh4",
+      "best_line": "20. Qh4 Na6 21. Qxh6+ Kg8 22. Qg5+ Kh8",
+      "classification": "blunder",
+      "cp_loss": 435,
+      "fen_after": "rn2r3/ppp3k1/4bR1p/8/2B1p3/2P1B3/PP1N2PP/R4QK1 b - - 2 20",
+      "fen_before": "rn2r3/ppp3k1/4bR1p/8/2B1p3/2P1B3/PP1N2PP/R3Q1K1 w - - 1 20",
+      "move_number": 20,
+      "played": "Qf1",
+      "played_line": "20. Qf1 Nd7 21. Rxe6 Rxe6 22. Bxe6 Rf8",
+      "ply": 39,
+      "score_before_cp": 1496,
+      "score_played_cp": 1061,
+      "side": "white",
+      "url": "https://www.chess.com/game/live/191106579864"
+    },
+    {
+      "best": "Rxf6",
+      "best_line": "17. Rxf6 Nd7 18. Rg6+ Kf8 19. Nh7+ Kf7",
+      "classification": "blunder",
+      "cp_loss": 262,
+      "fen_after": "rn2r1k1/ppp5/5n1p/3p4/4N1b1/2PBB3/PP1N2PP/R3QRK1 b - - 1 17",
+      "fen_before": "rn2r1k1/ppp5/5n1p/3p2N1/6b1/2PBB3/PP1N2PP/R3QRK1 w - - 0 17",
+      "move_number": 17,
+      "played": "Nge4",
+      "played_line": "17. Nge4 Nxe4 18. Bxe4 Rxe4 19. Nxe4 Nd7",
+      "ply": 33,
+      "score_before_cp": 1232,
+      "score_played_cp": 970,
+      "side": "white",
+      "url": "https://www.chess.com/game/live/191106579864"
+    }
+  ],
+  "current_week_move_counts": {
+    "blunder": 2,
+    "inaccuracy": 1,
+    "mistake": 2,
+    "ok": 18
+  },
   "previous_week": {
     "draws": 0,
     "earliest": "2026-12-22T21:49:08+03:00",
@@ -63,6 +116,6 @@
     "mistake": 31,
     "ok": 249
   },
-  "timestamp_msk": "2026-12-28T01:14:10.397985+03:00",
+  "timestamp_msk": "2026-12-29T04:51:57.501691+03:00",
   "week_start_msk": "2026-12-28"
 }

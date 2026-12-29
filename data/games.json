@@ -1328,5 +1328,19 @@
     "rating": 443,
     "result": "win",
     "url": "https://www.chess.com/game/live/190843217926"
+  },
+  "191106579864": {
+    "color": "white",
+    "date_msk": "2026-12-28T21:56:13+03:00",
+    "eco": "D02",
+    "end_time": 1798484173,
+    "id": "191106579864",
+    "opening": "https://www.chess.com/openings/London-System",
+    "opponent": "PerseveringMerit",
+    "opponent_rating": 415,
+    "plies": 45,
+    "rating": 451,
+    "result": "win",
+    "url": "https://www.chess.com/game/live/191106579864"
   }
 }

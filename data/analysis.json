@@ -18236,5 +18236,197 @@
       "capture_decisions": 2,
       "while_in_check": 1
     }
+  },
+  "191106579864": {
+    "analyzed_at_utc": "2026-12-29T01:51:57.501564+00:00",
+    "biggest_errors": [
+      {
+        "best": "Qh4",
+        "best_line": "20. Qh4 Na6 21. Qxh6+ Kg8 22. Qg5+ Kh8",
+        "classification": "blunder",
+        "cp_loss": 435,
+        "fen_after": "rn2r3/ppp3k1/4bR1p/8/2B1p3/2P1B3/PP1N2PP/R4QK1 b - - 2 20",
+        "fen_before": "rn2r3/ppp3k1/4bR1p/8/2B1p3/2P1B3/PP1N2PP/R3Q1K1 w - - 1 20",
+        "move_number": 20,
+        "played": "Qf1",
+        "played_line": "20. Qf1 Nd7 21. Rxe6 Rxe6 22. Bxe6 Rf8",
+        "ply": 39,
+        "score_before_cp": 1496,
+        "score_played_cp": 1061,
+        "side": "white"
+      },
+      {
+        "best": "Rxf6",
+        "best_line": "17. Rxf6 Nd7 18. Rg6+ Kf8 19. Nh7+ Kf7",
+        "classification": "blunder",
+        "cp_loss": 262,
+        "fen_after": "rn2r1k1/ppp5/5n1p/3p4/4N1b1/2PBB3/PP1N2PP/R3QRK1 b - - 1 17",
+        "fen_before": "rn2r1k1/ppp5/5n1p/3p2N1/6b1/2PBB3/PP1N2PP/R3QRK1 w - - 0 17",
+        "move_number": 17,
+        "played": "Nge4",
+        "played_line": "17. Nge4 Nxe4 18. Bxe4 Rxe4 19. Nxe4 Nd7",
+        "ply": 33,
+        "score_before_cp": 1232,
+        "score_played_cp": 970,
+        "side": "white"
+      },
+      {
+        "best": "Bxe3",
+        "best_line": "12. Bxe3 Ne4 13. Re1 Bg4 14. Bg5 Qxg5",
+        "classification": "mistake",
+        "cp_loss": 130,
+        "fen_after": "rnb1k2r/ppp1q2p/5n2/3p4/5B2/2PBPN2/PP4PP/RN1Q1RK1 b kq - 0 12",
+        "fen_before": "rnb1k2r/ppp1q2p/5n2/3p4/5B2/2PBbN2/PP3PPP/RN1Q1RK1 w kq - 0 12",
+        "move_number": 12,
+        "played": "fxe3",
+        "played_line": "12. fxe3 Rg8 13. c4 Bh3 14. Bg3 Nh5",
+        "ply": 23,
+        "score_before_cp": 572,
+        "score_played_cp": 442,
+        "side": "white"
+      },
+      {
+        "best": "c4",
+        "best_line": "8. c4 Bb4+ 9. Nc3 Qd6 10. Be2 Bxc3+",
+        "classification": "mistake",
+        "cp_loss": 104,
+        "fen_after": "rnbqkb1r/ppp4p/5n2/3p4/5B2/4PN2/PPP2PPP/RN1QKB1R b KQkq - 1 8",
+        "fen_before": "rnbqkb1r/ppp4p/5n2/3p2B1/8/4PN2/PPP2PPP/RN1QKB1R w KQkq - 0 8",
+        "move_number": 8,
+        "played": "Bf4",
+        "played_line": "8. Bf4 Nc6 9. Nc3 Bd6 10. Bg3 Bg4",
+        "ply": 15,
+        "score_before_cp": 440,
+        "score_played_cp": 336,
+        "side": "white"
+      },
+      {
+        "best": "Qxd5",
+        "best_line": "5. Qxd5 Bb4+ 6. c3 Be7 7. Qd1 Nc6",
+        "classification": "inaccuracy",
+        "cp_loss": 72,
+        "fen_after": "rnbqkb1r/pppn1ppp/8/3pP3/5B2/4PN2/PPP2PPP/RN1QKB1R b KQkq - 0 5",
+        "fen_before": "rnbqkb1r/pppn1ppp/8/3pP3/5B2/5N2/PPP1PPPP/RN1QKB1R w KQkq - 1 5",
+        "move_number": 5,
+        "played": "e3",
+        "played_line": "5. e3 Nb6 6. Bd3 Be7 7. c3 O-O",
+        "ply": 9,
+        "score_before_cp": 277,
+        "score_played_cp": 205,
+        "side": "white"
+      }
+    ],
+    "candidate_good_moves": [
+      {
+        "capture": true,
+        "check": false,
+        "cp_loss": 0,
+        "fen_before": "rnbqkb1r/pppn1p1p/8/3pP1p1/5B2/4PN2/PPP2PPP/RN1QKB1R w KQkq - 0 6",
+        "line": "6. Bxg5 Be7 7. Bxe7 Qxe7 8. Qxd5 Nb6",
+        "move_number": 6,
+        "played": "Bxg5",
+        "score_before_cp": 359,
+        "score_played_cp": 359,
+        "side": "white"
+      },
+      {
+        "capture": true,
+        "check": false,
+        "cp_loss": 0,
+        "fen_before": "rnbqkb1r/pppn3p/5p2/3pP1B1/8/4PN2/PPP2PPP/RN1QKB1R w KQkq - 0 7",
+        "line": "7. exf6 Nxf6 8. Be2 Bg7 9. c4 dxc4",
+        "move_number": 7,
+        "played": "exf6",
+        "score_before_cp": 424,
+        "score_played_cp": 424,
+        "side": "white"
+      },
+      {
+        "capture": true,
+        "check": false,
+        "cp_loss": 0,
+        "fen_before": "rnb1k2r/ppp4p/5n2/3p4/5B2/2PBqN2/PP4PP/RN1Q1RK1 w kq - 0 13",
+        "line": "13. Bxe3 O-O 14. Nbd2 Ng4 15. Bd4 Nc6",
+        "move_number": 13,
+        "played": "Bxe3",
+        "score_before_cp": 857,
+        "score_played_cp": 857,
+        "side": "white"
+      },
+      {
+        "capture": false,
+        "check": true,
+        "cp_loss": 0,
+        "fen_before": "rn2r1k1/ppp5/5n1p/8/4p1b1/2PBB3/PP1N2PP/R3QRK1 w - - 0 18",
+        "line": "18. Bc4+ Re6 19. Rxf6 Kg7 20. Bxe6 Kxf6",
+        "move_number": 18,
+        "played": "Bc4+",
+        "score_before_cp": 1132,
+        "score_played_cp": 1132,
+        "side": "white"
+      },
+      {
+        "capture": true,
+        "check": false,
+        "cp_loss": 0,
+        "fen_before": "rn2r1k1/ppp5/4bn1p/8/2B1p3/2P1B3/PP1N2PP/R3QRK1 w - - 2 19",
+        "line": "19. Rxf6 Kg7 20. Qh4 Na6 21. Qxh6+ Kg8",
+        "move_number": 19,
+        "played": "Rxf6",
+        "score_before_cp": 1495,
+        "score_played_cp": 1495,
+        "side": "white"
+      },
+      {
+        "capture": true,
+        "check": false,
+        "cp_loss": 2,
+        "fen_before": "rn3r2/ppp3k1/4bR1p/8/2B1p3/2P1B3/PP1N2PP/R4QK1 w - - 3 21",
+        "line": "21. Rxf8 Nd7 22. Rf7+ Kg8 23. Bxe6 Kh8",
+        "move_number": 21,
+        "played": "Rxf8",
+        "score_before_cp": 1496,
+        "score_played_cp": 1494,
+        "side": "white"
+      },
+      {
+        "capture": true,
+        "check": false,
+        "cp_loss": 0,
+        "fen_before": "rn3R2/ppp3k1/7p/8/2b1p3/2P1B3/PP1N2PP/R4QK1 w - - 0 22",
+        "line": "22. Nxc4 Nd7 23. Qf7#",
+        "move_number": 22,
+        "played": "Nxc4",
+        "score_before_cp": 1498,
+        "score_played_cp": 1498,
+        "side": "white"
+      },
+      {
+        "capture": false,
+        "check": true,
+        "cp_loss": 0,
+        "fen_before": "r4R2/ppp3k1/2n4p/8/2N1p3/2P1B3/PP4PP/R4QK1 w - - 1 23",
+        "line": "23. Qf7#",
+        "move_number": 23,
+        "played": "Qf7#",
+        "score_before_cp": 1499,
+        "score_played_cp": 1499,
+        "side": "white"
+      }
+    ],
+    "classification_counts": {
+      "blunder": 2,
+      "inaccuracy": 1,
+      "mistake": 2,
+      "ok": 18
+    },
+    "engine": "Stockfish 17.1",
+    "engine_time_per_position_s": 0.06,
+    "evaluated_user_moves": 23,
+    "mate_score_mapping_cp": 1500,
+    "mean_centipawn_loss": 49.2,
+    "threat_indicators": {
+      "capture_decisions": 1
+    }
   }
 }
