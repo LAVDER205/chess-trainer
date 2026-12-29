@@ -19,7 +19,7 @@
   </div>
   <div class="section-title"><h2>Выбрать навык</h2><p>Занимайся в своём темпе. Не нужно играть на скорость.</p></div>
   <div id="themes" class="theme-grid"></div>
-  <div class="footnote">Оригинальные учебные позиции проверены по правилам шахмат. Задания из партий используют сохранённые рекомендации Stockfish.</div>
+  <div class="footnote">Учебные позиции проверяются правилами и движком Stockfish. Сложность подстраивается по точности и времени решения.</div>
 </section>
 <section id="session" hidden>
   <div class="session-head"><button id="back" class="text-btn">← Тренировки</button><div class="session-status"><span id="counter"></span><span class="time" id="timer">15:00</span><button id="pause" class="text-btn">Пауза</button></div></div>
@@ -28,7 +28,7 @@
     <div class="board-wrap"><div id="turn" class="turn"></div><div id="board" class="board" role="group" aria-label="Шахматная доска"></div><p class="board-note">Нажми на фигуру, затем на поле назначения.</p></div>
     <article class="panel task">
       <div class="chips"><span id="topic" class="chip"></span><span id="difficulty" class="chip"></span></div>
-      <h2 id="prompt"></h2><p id="source"></p>
+      <p id="adaptation" class="hint" role="status" hidden></p><h2 id="prompt"></h2><p id="source"></p>
       <div id="feedback" aria-live="polite" class="feedback">Выбери ход.</div>
       <div id="hint-text" class="hint" hidden></div>
       <div id="solution" class="solution" hidden></div>
