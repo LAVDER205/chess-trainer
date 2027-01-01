@@ -3,28 +3,28 @@
     "draws": 0,
     "earliest": "2026-12-28T21:56:13+03:00",
     "first_rating": 451,
-    "games": 7,
-    "last_rating": 458,
-    "latest": "2026-12-29T11:19:37+03:00",
+    "games": 8,
+    "last_rating": 466,
+    "latest": "2027-01-01T22:19:07+03:00",
     "losses": 2,
     "openings": [
       {
-        "games": 3,
-        "name": "A40"
+        "games": 4,
+        "name": "B10"
       },
       {
         "games": 3,
-        "name": "B10"
+        "name": "A40"
       },
       {
         "games": 1,
         "name": "D02"
       }
     ],
-    "win_rate_pct": 71.4,
-    "wins": 5
+    "win_rate_pct": 75.0,
+    "wins": 6
   },
-  "current_week_analyzed": 7,
+  "current_week_analyzed": 8,
   "current_week_games": [
     {
       "color": "white",
@@ -88,6 +88,15 @@
       "rating": 458,
       "result": "win",
       "url": "https://www.chess.com/game/live/191159869078"
+    },
+    {
+      "color": "black",
+      "date_msk": "2027-01-01T22:19:07+03:00",
+      "eco": "B10",
+      "opponent": "hicham456",
+      "rating": 466,
+      "result": "win",
+      "url": "https://www.chess.com/game/live/191548625600"
     }
   ],
   "current_week_key_errors": [
@@ -186,6 +195,22 @@
       "score_played_cp": 1061,
       "side": "white",
       "url": "https://www.chess.com/game/live/191106579864"
+    },
+    {
+      "best": "Qc8",
+      "best_line": "5...Qc8 6. Bb5+ Nc6 7. Qxd5 e6 8. Qf3",
+      "classification": "blunder",
+      "cp_loss": 380,
+      "fen_after": "r2qkbnr/pp1npppp/8/3pNb2/8/5Q2/PPPP1PPP/RNB1KB1R w KQkq - 4 6",
+      "fen_before": "rn1qkbnr/pp2pppp/8/3pNb2/8/5Q2/PPPP1PPP/RNB1KB1R b KQkq - 3 5",
+      "move_number": 5,
+      "played": "Nd7",
+      "played_line": "5...Nd7 6. Qxf5 Ngf6 7. Nxd7 Nxd7 8. Qf3",
+      "ply": 10,
+      "score_before_cp": -151,
+      "score_played_cp": -531,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/191548625600"
     },
     {
       "best": "Qf6+",
@@ -298,13 +323,29 @@
       "score_played_cp": 388,
       "side": "white",
       "url": "https://www.chess.com/game/live/191159441176"
+    },
+    {
+      "best": "e6",
+      "best_line": "4...e6 5. d4 Bd6 6. Qg4 Kf8 7. Qf3",
+      "classification": "mistake",
+      "cp_loss": 180,
+      "fen_after": "rn1qkbnr/pp2pppp/8/3pNb2/8/8/PPPP1PPP/RNBQKB1R w KQkq - 2 5",
+      "fen_before": "rnbqkbnr/pp2pppp/8/3pN3/8/8/PPPP1PPP/RNBQKB1R b KQkq - 1 4",
+      "move_number": 4,
+      "played": "Bf5",
+      "played_line": "4...Bf5 5. Bb5+ Bd7 6. Qh5 g6 7. Nxd7",
+      "ply": 8,
+      "score_before_cp": 0,
+      "score_played_cp": -180,
+      "side": "black",
+      "url": "https://www.chess.com/game/live/191548625600"
     }
   ],
   "current_week_move_counts": {
-    "blunder": 19,
-    "inaccuracy": 10,
-    "mistake": 22,
-    "ok": 127
+    "blunder": 20,
+    "inaccuracy": 12,
+    "mistake": 23,
+    "ok": 151
   },
   "previous_week": {
     "draws": 0,
@@ -354,6 +395,6 @@
     "mistake": 31,
     "ok": 249
   },
-  "timestamp_msk": "2027-01-01T02:34:31.632033+03:00",
+  "timestamp_msk": "2027-01-02T02:34:45.037392+03:00",
   "week_start_msk": "2026-12-28"
 }
